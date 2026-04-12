@@ -6,8 +6,8 @@ Baixe os binários necessários e coloque na raiz do projeto:
 #####################################################
 
 O próximo passo é ativar o ambiente virtual:
-  ./Scripts/activate -> linux
-  Scripts\activate.bat -> windows
+  linux => ./Scripts/activate
+  windows => Scripts\activate.bat
   
 #####################################################
 
@@ -20,6 +20,8 @@ Para executar o sistema, basta digitar flet run
 #####################################################
 
 (OPCIONAL)
-Crie um arquivo cookies.txt na raiz do projeto e coloque seus cookies da sua sessão no tiktok
+Crie um arquivo cookies.txt na raiz do projeto e coloque os cookies da sua sessão no tiktok
 
 Isso melhora o funcionamento e evita bloqueios do tiktok para baixar os videos.
+
+A legenda do video é gerada através do Whisper, você pode alterar o modelo de acordo com suas necessidades.
