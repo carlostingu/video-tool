@@ -3,6 +3,7 @@ import subprocess
 import json
 import os
 
+from pathlib import Path
 from typing import Callable, Optional
 
 class YtDlp:
@@ -26,8 +27,11 @@ class YtDlp:
             "--no-warnings",
             "--retries", "3",
             "--socket-timeout", "15",
-            "--cookies", self.cookies_file,
         ]
+
+        file = Path(self.cookies_file)
+        if file.exists():
+            self.base_args["--cookies"] = self.cookies_file
 
     # =========================
     # CORE

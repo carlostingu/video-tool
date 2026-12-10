@@ -319,8 +319,6 @@ async def home(page: ft.Page):
         page.update()
 
     async def start_download(e):
-        result = await yt_dlp.get_info(input_url.value)
-        
         edit_disabled_elements([
             input_url,
             button_download,
